@@ -4,6 +4,14 @@
 
 # Mind Distill Factory · 思维蒸馏工厂
 
+> **项目暂停维护（2026 年 12 月起）**
+>
+> 作者备考期间，本仓库暂停开发，考研结束后恢复。现有 gallery 中的 Skill 可以照常安装使用，管线代码和测试保持可运行状态。
+>
+> 暂停期间 issue 和 PR 不一定能及时回复，合作与交流请留言，我会定期集中回复。
+>
+> 恢复路线见 [ROADMAP.md](ROADMAP.md)。
+
 Mind Distill Factory turns a thinker's sources, habits of judgment, voice texture, and failure modes into installable **Codex Skills**.
 
 思维蒸馏工厂把思想家的原始材料、判断习惯、表达质感和失效边界，蒸馏成可安装的 **Codex Skill**。
